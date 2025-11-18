@@ -1,0 +1,9 @@
+---
+- name: Configurar sudo sin clave para GProfesores
+  ansible.builtin.copy:
+    dest: /etc/sudoers.d/GProfesores
+    content: "%GProfesores ALL=(ALL) NOPASSWD: ALL"
+    owner: root
+    group: root
+    mode: '0440'
+
